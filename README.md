@@ -3,6 +3,8 @@
 A small macOS app that shows the usage of your local **Codex** and **Claude Code** profiles in one window:
 Codex plan limits with their reset times, and Claude Code's local token, session and message totals.
 
+![AgentGauge: two Codex profiles with their plan limits and a Claude Code profile with its local activity](docs/screenshot.png)
+
 > [!NOTE]
 > AgentGauge is an unofficial tool, not affiliated with or endorsed by Anthropic or OpenAI. It relies on internal
 > interfaces of Codex and Claude Code, which can change between versions.
